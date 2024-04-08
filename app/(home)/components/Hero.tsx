@@ -4,6 +4,7 @@ import Link from "next/link";
 import React from "react";
 import Title from "./Title";
 
+
 const Hero = () => {
   return (
     <div className="min-h-[60vh] flex flex-col-reverse lg:flex-row lg:gap-0 gap-14 items-center justify-between">
@@ -21,7 +22,7 @@ const Hero = () => {
           <Title text="Contact Me 📪 " className=" text-xl fontno" />
       
         </Link>
-        <Link href="/cv.pdf" download="my_cv.pdf"className="inline-block group">
+        <Link href="/cv.pdf" className="inline-block ">
           <p className="mb-5 text-2xl font-bold underline underline-offset-8 decoration-green-500 -rotate-2">Download CV</p>
         </Link>
           

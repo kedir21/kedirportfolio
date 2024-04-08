@@ -1,9 +1,9 @@
 import { ModeToggle } from '@/components/DarkModeBtn'
 import { cn } from '@/lib/utils';
 import Link from 'next/link';
-import { SiGithub } from "react-icons/si";
+import { SiGithub, SiTelegram } from "react-icons/si";
 import { SiLinkedin } from "react-icons/si";
-import { SiX } from "react-icons/si";
+
 
 const Navbar = ({className,className1}:{className?:string,className1?:string}) => {
     const socials = [
@@ -18,9 +18,9 @@ const Navbar = ({className,className1}:{className?:string,className1?:string}) =
         Icon:SiGithub,
         },
         {
-        link:"linkden.com",
-        label:"X",
-        Icon:SiX,
+        link:"https://t.me/kna21",
+        label:"Telegram",
+        Icon:SiTelegram,
         },
 ]
   return (
