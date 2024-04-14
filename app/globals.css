@@ -82,3 +82,15 @@
     box-shadow: 0 0 200px 130px #c026d3;
 
   }
+
+  ::-webkit-scrollbar{
+    width: 7px;
+  }
+  ::-webkit-scrollbar-track{
+    background: #642bff;
+    opacity: 0.2;
+  }
+  ::-webkit-scrollbar-thumb{
+    background: linear-gradient(#642bff, #ff22e6);
+    border-radius: 10px;
+  }
