@@ -1,5 +1,5 @@
 import React from 'react'
-import { SiBootstrap, SiFirebase, SiJavascript, SiMysql, SiNodedotjs, SiOpenai, SiReact, SiStripe, SiTailwindcss, SiThemoviedatabase, SiVite, SiYoutube } from 'react-icons/si'
+import { SiBootstrap, SiFirebase, SiJavascript, SiMysql, SiNextdotjs, SiNodedotjs, SiOpenai, SiReact, SiStripe, SiTailwindcss, SiThemoviedatabase, SiTypescript, SiVite, SiYoutube } from 'react-icons/si'
 import Title from './Title'
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
@@ -29,13 +29,6 @@ const Projects = () => {
             background:"bg-indigo-500",
         },
         {
-            title:"Instagram Clone",
-            tech:[SiReact,SiTailwindcss,SiJavascript,],
-            link:"https://insta-clone-nextjs.vercel.app/",
-            cover:"/instagramClone.png",
-            background:"bg-green-500",
-        },
-        {
             title:"Evangadi Forum",
             tech:[SiReact,SiNodedotjs,SiMysql,],
             link:"https://forum-frontend-7wi.pages.dev/login",
@@ -49,6 +42,21 @@ const Projects = () => {
             cover:"/netflixClone.jpg",
             background:"bg-indigo-500",
         },
+        {
+            title:"Zoom Clone",
+            tech:[SiReact,SiNextdotjs,SiTypescript],
+            link:"https://zoom-clone-next.vercel.app/",
+            cover:"/zoomclone.png",
+            background:"bg-indigo-500",
+        },
+        {
+            title:"Instagram Clone",
+            tech:[SiReact,SiTailwindcss,SiJavascript,],
+            link:"https://insta-clone-nextjs.vercel.app/",
+            cover:"/instagramClone.png",
+            background:"bg-green-500",
+        },
+
     ]
   return (
     <div className='py-10 p-5 sm:p-0'>
